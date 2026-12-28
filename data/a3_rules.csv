@@ -1,0 +1,9 @@
+rule,statement
+R1,(P & R) -> E
+R2,P -> (Q | ~Q)
+R3,(P & ~R) & R
+R4,(P -> Q) <-> (~Q -> ~P)
+R5,(P | Q) -> R
+R6,~(P & Q) <-> (~P | ~Q)
+R7,(P -> Q) & (Q -> R) & ~(P -> R)
+R8,(P <-> Q) | (R & E)

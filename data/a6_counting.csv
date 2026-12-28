@@ -1,0 +1,13 @@
+id,topic,type,inputs
+C1,Timetable,permutation,n=8;r=5
+C2,Committee,combination,n=12;r=4
+C3,Committee with condition,committee_min,first=7;second=5;size=4;min_first=2
+C4,Seating (row),row,n=6
+C5,Seating (circle),circle,n=6
+C6,Seating with condition,adjacent,n=6
+C7,Room codes (repeats),codes_repeat,letters=3;digits=2
+C8,Room codes (no repeats),codes_norepeat,letters=3;digits=2
+C9,Arranging letters,word,word=SCHEDULE
+C10,Inclusion-exclusion,inclusion_exclusion,total=60;a=35;b=28;c=20;ab=12;ac=9;bc=7;abc=4
+C11,Binomial theorem,binomial,n=7;x=3;y=4
+C12,Pascal's triangle,pascal,row=10
